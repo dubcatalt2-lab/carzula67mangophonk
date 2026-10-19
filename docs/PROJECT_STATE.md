@@ -108,3 +108,12 @@ Prepared from origin/main abe77cc in .artifacts/ashburn-default to preserve coll
 ## 2026-10-16 - Explanatory comment cleanup (local only)
 
 Prepared in C:/Users/dubca/Downloads/Novene-Comments-20261016, branch maintenance/comments-20261016, base origin/main46c6ed6. Original dirty VPN/solver work is untouched. Six source files lose24 explanatory comments, including5 in obfs.py; JavaScript/Python syntax trees unchanged. Existing names/APIs/obfuscation mappings/licenses remain. Existing obfuscation build and20 unit tests pass; community browser test passes with no page errors. Full published browser suite passes wallpaper/hover stages but times out on external example.com navigation in the isolated local environment. No commit, push or deployment.
+
+## 2026-10-18 - Search worker prefix mismatch repaired locally
+
+Active maintenance source: C:/Users/dubca/Downloads/Novene-Comments-20261016, branch maintenance/comments-20261016, base a2a0801. User reported testing.itcode.fyi search displaying server's own Page not found message. public/engine.mjs configured /X7r3Q/ while novene-sw.js handled /browse/, published as /4otig/. Engine now uses matching source /browse/ so both compile to /4otig/. No changes to VPN, default provider, credentials or account behavior. Added tests/search-routing.test.mjs exercising source and encoded published worker interception using the engine's actual configured prefix; non-browsing API requests remain untouched.
+
+npm run build completed; npm test22/22 and git diff --check pass. Isolated local server8082 uses the public Novene backend with separate local test data; existing8081 unchanged. Real browser search now reaches DuckDuckGo through /4otig/ with no404 responses. DuckDuckGo itself still responds with home-error/418 through the shared exit. Existing optional Bing reader verified query, second query, result click and Back. Do not claim DuckDuckGo upstream access repaired. No push/deployment performed; public site will retain old routing until release.
+## 2026-10-19 Search release candidate
+
+User authorized rebuilding obfuscation/renaming and pushing/deploying both projects. Novene existing publication pipeline rebuilt: vendor engine names, first-party identifiers/DOM paths and encoded strings retained.22 unit tests pass including source/published worker-prefix interception; community browser suite and live local Bing query/second query/result/Back pass. DuckDuckGo upstream errors remain separate from the repaired site404 route. Commit message is pending before GitHub update; no activation yet.

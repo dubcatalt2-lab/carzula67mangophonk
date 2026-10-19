@@ -20,7 +20,7 @@ export function bootstrap(){
   const endpoint=new URL('/wisp/',location.href);endpoint.protocol=location.protocol==='https:'?'wss:':'ws:';
   const transport=new HttpClient({wisp:endpoint.href,websocket:endpoint.href});
   await timeout(transport.init(),20000,'client never started, might be bugged contact @vdrtes or @zaka13mc on discord for bugs/help');
-  const controller=new window.$__90638Controller.Controller({serviceworker:registration.active,transport,config:{prefix:'/X7r3Q/',__90638Path:'/vendor/engine/__90638.js',injectPath:'/vendor/controller/controller.inject.js',wasmPath:'/vendor/engine/__90638.wasm',virtualWasmPath:'__90638.wasm.js'},__90638Config:{flags:{captureErrors:false,cleanErrors:false,sourcemaps:false,rewriterLogs:false,allowFailedIntercepts:true}}});
+  const controller=new window.$__90638Controller.Controller({serviceworker:registration.active,transport,config:{prefix:'/browse/',__90638Path:'/vendor/engine/__90638.js',injectPath:'/vendor/controller/controller.inject.js',wasmPath:'/vendor/engine/__90638.wasm',virtualWasmPath:'__90638.wasm.js'},__90638Config:{flags:{captureErrors:false,cleanErrors:false,sourcemaps:false,rewriterLogs:false,allowFailedIntercepts:true}}});
   state('Preparing the browser...');
   await timeout(controller.wait(),15000,'client broken, try CTRL + SHIFT + R or contact @vdrtes or @zaka13mc on discord');
   state('Ready');
